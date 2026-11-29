@@ -11,3 +11,7 @@ def calculer_moyenne(ventes):
     return sum(ventes) / len(ventes)
 
 print("La moyenne est :", calculer_moyenne(ventes))
+def calculer_maximum(ventes):
+    return max(ventes)
+
+print("La vente maximale est :", calculer_maximum(ventes))
